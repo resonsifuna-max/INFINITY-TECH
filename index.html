@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INFINITY: IT services and products</title>
+<meta name="description" content="INFINITY offers computer repair, network setup, websites, security and tech products.">
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e6faef;--ink:#0b0f0d;--soft:#2c4a3a;--line:#97dbb8;--tint:#6fe3a5;--accent:#0b0f0d;--on:#6fe3a5;--sun:#12a562;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b0f0d;--ink:#effcf5;--soft:#b5dcc8;--line:#2c6b4a;--tint:#0f5a35;--accent:#6fe3a5;--on:#0b0f0d;--sun:#2fd687}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b0f0d;--ink:#effcf5;--soft:#b5dcc8;--line:#2c6b4a;--tint:#0f5a35;--accent:#6fe3a5;--on:#0b0f0d;--sun:#2fd687}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+.wrap{max-width:66rem;margin:auto;padding:0 1.25rem}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;padding-top:1rem;padding-bottom:1rem}
+.brand{font-weight:800;font-size:1.25rem}
+a{color:var(--accent)}
+nav a{margin-left:1.25rem;color:var(--ink);text-decoration:none;font-weight:500;padding-bottom:.25rem}
+nav a[aria-current]{border-bottom:3px solid var(--sun)}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.05;letter-spacing:-.02em;margin:0 0 1rem}
+h2{font-size:1.8rem;margin:3.5rem 0 1rem}
+h3{margin:0;font-size:1.15rem}
+p{margin:.4rem 0;color:var(--soft);max-width:60ch}
+.hero{background:var(--tint);padding:3.5rem 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:2.5rem;align-items:start}
+button,.btn{font:500 1rem "Schibsted Grotesk",system-ui,sans-serif;border:1px solid var(--accent);background:var(--accent);color:var(--on);padding:.7rem 1.1rem;border-radius:6px;cursor:pointer;text-decoration:none;display:inline-block}
+.ghost{background:transparent;color:var(--accent)}
+.picker{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--sun);padding:1.5rem;border-radius:8px}
+.picker button{display:block;width:100%;text-align:left;margin:.5rem 0;background:transparent;color:var(--ink);border-color:var(--line)}
+.picker button[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;padding:1.4rem 0;border-top:1px solid var(--line)}
+.row p{margin:0}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
+.item{border:1px solid var(--line);border-radius:8px;padding:1.25rem;display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
+.item button{margin-top:auto}
+label{display:block;font-weight:500;margin-bottom:.8rem}
+input,textarea{display:block;width:100%;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:.65rem;margin-top:.25rem}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+footer{border-top:1px solid var(--line);margin-top:4rem;padding:1.5rem 0}
+[hidden]{display:none!important}
+.item{background:var(--bg);animation:popin .5s backwards,float 2.4s ease-in-out infinite alternate;transition:scale .2s,box-shadow .2s}
+.item:nth-child(2){animation-delay:.12s,-.8s}
+.item:nth-child(3){animation-delay:.24s,-1.6s}
+.item:nth-child(4){animation-delay:.36s,-2.2s}
+.item:hover,.item:focus-within{animation-play-state:paused;scale:1.06;box-shadow:0 12px 28px rgba(18,165,98,.4);border-color:var(--sun);position:relative}
+@keyframes popin{from{opacity:0;scale:.6}}
+.row{border:1px solid var(--line);border-radius:8px;padding:1.25rem;margin-bottom:1.1rem;animation:drop .7s cubic-bezier(.3,1.5,.6,1) backwards,shake .9s .7s ease-in-out infinite;transition:scale .2s,box-shadow .2s}
+.row:nth-of-type(2){animation-delay:.15s,.85s}
+.row:nth-of-type(3){animation-delay:.3s,1s}
+.row:nth-of-type(4){animation-delay:.45s,1.15s}
+@keyframes drop{from{opacity:0;translate:0 -90px}}
+@keyframes shake{25%{translate:-5px 0}75%{translate:5px 0}}
+.row:hover,.row:active{animation-play-state:paused;scale:1.03;box-shadow:0 12px 28px rgba(18,165,98,.4);border-color:var(--sun)}
+@media(prefers-reduced-motion:reduce){.row{animation:none;transition:none}}
+@keyframes float{from{translate:0 -7px}to{translate:0 7px}}
+@media(prefers-reduced-motion:reduce){.item{animation:none;transition:none}}
+header,footer{background:#0b0f0d;color:#6fe3a5}
+.hero p{color:var(--ink)}
+nav a{color:#fff}
+footer{border-color:#254236}
+footer a{color:#6fe3a5}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="brand">INFINITY</span>
+  <nav><a href="#services">Services</a><a href="#products">Products and contact</a></nav>
+</div></header>
+
+<main>
+<section id="p-services">
+  <div class="hero"><div class="wrap two">
+    <div>
+      <h1>Technology that works when your business does.</h1>
+      <p>We set up, fix and protect the computers, networks and websites that small businesses and homes rely on.</p>
+      <p style="margin-top:1.5rem"><a class="btn" href="#products" data-ask="A quote">Request a quote</a></p>
+    </div>
+    <div class="picker">
+      <h3>What do you need help with?</h3>
+      <button aria-pressed="false" data-s="Network setup">My internet or Wi-Fi is unreliable</button>
+      <button aria-pressed="false" data-s="Computer repair and support">My computer is slow or broken</button>
+      <button aria-pressed="false" data-s="Websites">I need a website</button>
+      <button aria-pressed="false" data-s="Security and backup">I’m worried about losing data</button>
+      <div id="answer" aria-live="polite"></div>
+    </div>
+  </div></div>
+  <div class="wrap">
+    <h2>Our services</h2>
+    <div class="row"><h3>Computer repair and support</h3><p>Diagnosis, repairs, upgrades and software setup, on site or remotely.</p></div>
+    <div class="row"><h3>Network setup</h3><p>Wi-Fi coverage, cabling, routers and printers that stay connected.</p></div>
+    <div class="row"><h3>Websites</h3><p>Fast, mobile-friendly sites, with help on domains, hosting and business email.</p></div>
+    <div class="row"><h3>Security and backup</h3><p>Antivirus, safer passwords, automatic backups and data recovery advice.</p></div>
+  </div>
+</section>
+
+<section id="p-products" class="wrap" hidden>
+  <h1 style="margin-top:3rem">Products</h1>
+  <p>Tell us what you need and your budget, and we’ll reply with a quote.</p>
+  <div class="items" style="margin-top:1.5rem">
+    <div class="item"><h3>Laptops and desktops</h3><p>Machines matched to office, school or design work.</p><button class="ghost" data-ask="Laptops and desktops">Ask about computers</button></div>
+    <div class="item"><h3>Networking gear</h3><p>Routers, mesh Wi-Fi, switches and cables.</p><button class="ghost" data-ask="Networking gear">Ask about networking</button></div>
+    <div class="item"><h3>Security cameras</h3><p>Camera kits with setup and phone viewing.</p><button class="ghost" data-ask="Security cameras">Ask about cameras</button></div>
+    <div class="item"><h3>Accessories and power</h3><p>Keyboards, monitors, storage drives and backup power.</p><button class="ghost" data-ask="Accessories and power">Ask about accessories</button></div>
+  </div>
+  <div class="two" id="contact" style="margin-top:1rem">
+    <div>
+      <h2>Contact us</h2>
+      <p>Email: <span id="em"></span></p>
+      <p>Phone and WhatsApp: <span id="ph"></span></p>
+      <p>Write your message, then send it by email or WhatsApp.</p>
+    </div>
+    <form id="f" style="margin-top:3.5rem">
+      <label>Your name<input id="n" required></label>
+      <label>What are you asking about?<input id="t" required></label>
+      <label>Details<textarea id="m" rows="4" required></textarea></label>
+      <div class="actions">
+        <button value="email">Send by email</button>
+        <button value="wa">Send on WhatsApp</button>
+        <button type="button" class="ghost" id="copy">Copy message</button>
+      </div>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><strong>INFINITY</strong><br>Email: <a href="mailto:reignsinfinity@gmail.com">reignsinfinity@gmail.com</a><br>Phone: <a href="tel:+254701847537">0701847537</a><br>© 2026 INFINITY</div></footer>
+
+<script>
+// EDIT THESE with your real details
+const EMAIL = "reignsinfinity@gmail.com";
+const WHATSAPP = "254701847537"; // digits only, with country code
+const PHONE = "0701847537";
+
+const $ = id => document.getElementById(id);
+$("em").textContent = EMAIL;
+$("ph").textContent = PHONE;
+function show(){
+  const p = location.hash === "#products" ? "products" : "services";
+  $("p-services").hidden = p !== "services";
+  $("p-products").hidden = p !== "products";
+  document.querySelectorAll("nav a").forEach(a =>
+    a.hash === "#" + p ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
+  scrollTo(0,0);
+}
+addEventListener("hashchange", show); show();
+
+function ask(topic){
+  $("t").value = topic;
+  if (location.hash !== "#products") location.hash = "products";
+  setTimeout(() => $("contact").scrollIntoView(), 50);
+}
+document.querySelectorAll("[data-ask]").forEach(el => el.onclick = e => { e.preventDefault(); ask(el.dataset.ask); });
+
+const tips = {
+  "Network setup":"We check coverage, router settings and cabling, then fix the weak spots.",
+  "Computer repair and support":"We find the cause first and agree the cost with you before repairing.",
+  "Websites":"We plan your pages, build the site and put it online.",
+  "Security and backup":"We set up automatic backups and tighten up your accounts."
+};
+document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-s]").forEach(x => x.setAttribute("aria-pressed", x === b));
+  const s = b.dataset.s;
+  $("answer").innerHTML = "<p><strong>" + s + ".</strong> " + tips[s] + "</p><button class='go'>Ask about this</button>";
+  const go = $("answer").querySelector(".go");
+  go.style.cssText = "background:var(--accent);color:var(--on)";
+  go.onclick = () => ask(s);
+});
+
+const text = () => "Name: " + $("n").value + "\nAbout: " + $("t").value + "\n\n" + $("m").value;
+$("f").onsubmit = e => {
+  e.preventDefault();
+  if (e.submitter && e.submitter.value === "wa") {
+    if (!WHATSAPP) { $("status").textContent = "WhatsApp number not added yet. Use email or copy the message."; return; }
+    window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text()), "_blank");
+  } else {
+    location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Enquiry: " + $("t").value) + "&body=" + encodeURIComponent(text());
+  }
+  $("status").textContent = "Finish sending in the app that opens. If nothing opens, use Copy message.";
+};
+$("copy").onclick = () => {
+  if (!$("f").reportValidity()) return;
+  navigator.clipboard.writeText(text())
+    .then(() => $("status").textContent = "Message copied.")
+    .catch(() => $("status").textContent = "Couldn’t copy. Select your text and copy it by hand.");
+};
+</script>
+</body>
+</html>
